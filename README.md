@@ -18,7 +18,7 @@
   <a href="https://www.linkedin.com/in/muskan-gupta-858753252/">
     <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>  
-  <a href="mailto:muskangupta7414@gmail.com">
+  <a href="mailto:muskangupta9307@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
 </p>
